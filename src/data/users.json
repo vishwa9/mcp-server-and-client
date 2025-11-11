@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "name": "John Smith",
+    "email": "john.smith@email.com",
+    "address": "123 Main Street, New York, NY 10001",
+    "phone": "+1-212-555-0123"
+  },
+  {
+    "id": "2",
+    "name": "Emily Johnson",
+    "email": "emily.j@email.com",
+    "address": "456 Park Avenue, Boston, MA 02108",
+    "phone": "+1-617-555-0456"
+  },
+  {
+    "id": "3",
+    "name": "Michael Chen",
+    "email": "m.chen@email.com",
+    "address": "789 Market Street, San Francisco, CA 94105",
+    "phone": "+1-415-555-0789"
+  },
+  {
+    "id": "4",
+    "name": "Sarah Williams",
+    "email": "sarah.w@email.com",
+    "address": "321 Oak Road, Seattle, WA 98101",
+    "phone": "+1-206-555-0321"
+  },
+  {
+    "id": "5",
+    "name": "David Rodriguez",
+    "email": "d.rodriguez@email.com",
+    "address": "654 Pine Street, Miami, FL 33101",
+    "phone": "+1-305-555-0654"
+  },
+  {
+    "id": "6",
+    "name": "vishwa",
+    "email": "abc@gmail.com",
+    "address": "dmnsldmol",
+    "phone": "88882829393"
+  },
+  {
+    "id": "7",
+    "name": "lavi",
+    "email": "abc@xyz.com",
+    "address": "bjbj",
+    "phone": "88882829393"
+  },
+  {
+    "id": "8",
+    "name": "chauhan",
+    "email": "broski@xyz.com",
+    "address": "some random street",
+    "phone": "8754345678"
+  },
+  {
+    "id": "9",
+    "name": "vi",
+    "email": "vi.singh@example.com",
+    "address": "123 Main St, Mumbai, India",
+    "phone": "+91-9876543210"
+  },
+  {
+    "id": "10",
+    "name": "Sofia Alvarez",
+    "email": "sofia.alvarez@example.com",
+    "address": {
+      "street": "1587 Mapleview Drive",
+      "city": "Fairfield",
+      "state": "CA",
+      "postalCode": "94533",
+      "country": "USA"
+    },
+    "phone": "+1-555-0137"
+  },
+  {
+    "id": "11",
+    "name": "Marcus Jacobs",
+    "email": "marcus.jacobs@example.com",
+    "address": "123 Oak Street, Springfield, IL, 62701",
+    "phone": "555-123-4567"
+  },
+  {
+    "id": "12",
+    "name": "Emily Johnson",
+    "email": "emily.johnson@example.com",
+    "address": "123 Main Street, Anytown, USA",
+    "phone": "555-123-4567"
+  }
+]
